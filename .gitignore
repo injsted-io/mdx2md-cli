@@ -1,0 +1,46 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env*
+.env.local
+
+# Optional npm/yarn lock file override
+package-lock.json
+pnpm-lock.yaml
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+
+# Local coverage/performance output
+coverage/
+*.lcov
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Build outputs (if any used)
+dist/
+build/
+
+# Outputs from bundlers or transpilers, if used
+*.tsbuildinfo
+
+# pnpm-specific store local folder
+.pnp.*
