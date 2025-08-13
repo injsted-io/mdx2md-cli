@@ -1,0 +1,21 @@
+{
+  "name": "@injsted-io/mdx2md-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Convert MDX to Markdown by stripping MDX-only syntax",
+  "bin": { "mdx2md": "./index.mjs" },
+  "files": ["index.mjs"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "author": "Injsted IO",
+  "dependencies": {
+    "globby": "^14.1.0",
+    "remark-frontmatter": "^5.0.0",
+    "remark-gfm": "^4.0.1",
+    "remark-mdx": "^3.1.0",
+    "remark-parse": "^11.0.0",
+    "remark-stringify": "^11.0.0",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.0.0"
+  }
+}
